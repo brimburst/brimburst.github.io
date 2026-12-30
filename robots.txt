@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://brimburst.github.io/sitemap.xml
